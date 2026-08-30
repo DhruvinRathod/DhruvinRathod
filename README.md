@@ -32,10 +32,7 @@ I’m currently open to **Werkstudent Software Engineering / Java Backend opport
 - Built periodic PostgreSQL-to-Oracle replication using Spring Batch and worked with Kafka for asynchronous downstream notifications.
 - Worked with JUnit, Mockito, JWT/OAuth2 and SonarQube quality gates with **>90% code coverage**, and contributed to Java modernization from 8 to 17 and later 21.
 
-## Selected projects
-
-### [Spring Boot REST Blog](https://github.com/DhruvinRathod/java-spring-rest-blog)
-Backend project using Spring Boot, Spring Data JPA, REST, Spring Security, H2, Maven, testing dependencies and Docker packaging.
+## Selected Projects
 
 ### [Face Recognition Attendance Portal](https://github.com/DhruvinRathod/face-recognition-attendance-portal)
 Teacher-only Django application with authentication, browser-camera input, OpenCV/LBPH recognition, attendance workflows, persistence, CSV reporting and automated tests.
