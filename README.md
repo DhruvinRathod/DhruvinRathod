@@ -40,9 +40,6 @@ Teacher-only Django application with authentication, browser-camera input, OpenC
 ### Multilingual Model Adaptation & Routing
 Research on multilingual adaptation using LoRA experts, embedding-based routing and reproducible evaluation workflows. Achieved **93.27% Top-1** and **98.23% Top-2 routing accuracy** in the current evaluation setup.
 
-### [Machine Unlearning & Backdoor Behaviour](https://github.com/DhruvinRathod/Bckdr_attck)
-Research on selective machine unlearning and backdoor behaviour in deep face-recognition models.
-
 ## Certifications
 
 - Microsoft Certified: Azure Data Fundamentals
