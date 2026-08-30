@@ -57,8 +57,10 @@ The academic team repository is private, so I describe the technical work and re
 ### How to Train Your Large Language Model 2 (HTYLLM2)
 Current academic project-group work on efficient multilingual LLM adaptation, LoRA cluster experts, routing, reproducible evaluation and low-resource language performance across 198 languages.
 
-### [Face Recognition Attendance Portal](https://github.com/DhruvinRathod/face-recognition-attendance-portal)
-Teacher-only Django application with authentication, browser-camera input, OpenCV/LBPH recognition, attendance workflows, persistence, CSV reporting and automated tests.
+### Face Recognition Attendance Portal
+Role-based Django attendance application with course/session workflows, review, correction, finalization, CSV export and a local consent-based OpenCV/LBPH recognition prototype.
+
+[**Live Demo ↗**](https://face-attendance-demo.onrender.com) · [**Source Code ↗**](https://github.com/DhruvinRathod/face-recognition-attendance-portal)
 
 ## Certifications
 
