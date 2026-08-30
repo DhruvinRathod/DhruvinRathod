@@ -2,9 +2,9 @@
 
 ### Software Engineer · M.Sc. Computer Science Student · Backend & Applied AI
 
-I'm a software engineer with **3+ years of professional experience** building backend services, REST APIs, data workflows, and automation. I am currently pursuing an **M.Sc. in Computer Science at Paderborn University, Germany**, with a growing focus on machine learning, LLMs, and secure intelligent systems.
+I'm a software engineer with **3+ years of professional experience** in Java, Spring Boot, Spring Batch, REST services, healthcare data migration, automation, testing, and CI/CD. I am currently pursuing an **M.Sc. in Computer Science at Paderborn University, Germany**, with a growing focus on machine learning, LLMs, and secure intelligent systems.
 
-I'm currently open to **Werkstudent Software Engineering opportunities in Germany**.
+I'm currently open to **Werkstudent opportunities in Software Engineering, Java / Backend Development, and Applied AI / Data in Germany**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dhruvinrathod.github.io-c8ff32?style=flat-square&logo=github&logoColor=111111)](https://dhruvinrathod.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvinsinh-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dhruvinsinh)
@@ -12,22 +12,26 @@ I'm currently open to **Werkstudent Software Engineering opportunities in German
 
 ## What I work with
 
-- **Backend:** Java, Spring Boot, REST APIs, Microservices, Django
-- **Programming & Data:** Python, SQL, JavaScript, PostgreSQL, Oracle SQL
-- **AI & Machine Learning:** PyTorch, Transformers, LLMs, Computer Vision
-- **Cloud & Delivery:** Microsoft Azure, Git, GitHub, Jenkins, CI/CD, Linux
+- **Backend:** Java, Spring Boot, Spring Batch, REST APIs, Microservices, Django
+- **Data & Integration:** PostgreSQL, Oracle SQL, Kafka, data migration, validation workflows
+- **Testing & Delivery:** JUnit, Mockito, SonarQube, Git, Jenkins, CI/CD
+- **AI & Machine Learning:** Python, PyTorch, Hugging Face Transformers, LLMs, Computer Vision
 
 ## Professional experience
 
-### Software Engineer — Accenture
+### Software Engineer / Java Developer — Accenture
 
 `July 2021 – March 2025`
 
-- Developed **20+ REST APIs and microservices** using Java and Spring Boot.
-- Coordinated healthcare data migrations across **9+ regions**, including production migrations.
-- Built SQL-based validation and reporting workflows for enterprise healthcare data.
-- Automated recurring data operations using Spring Batch, scripts, and enterprise tooling.
-- Supported CI/CD delivery with Git and Jenkins.
+Worked for a North American healthcare client on migration of health-insurance data from a legacy platform to Epic EHR.
+
+- Developed a **multithreaded Spring Batch utility** to compare legacy and Epic records in chunks and process mismatches concurrently using the Executor Framework and `CompletableFuture`.
+- Automated generation of data-load validation reports after migration batch jobs, reducing approximately **9 hours of manual effort**.
+- Built backend services for a **Quick View application** in Spring Boot; its UI communicated with **3 Spring REST services** through an API Gateway.
+- Built a Spring Batch utility to periodically replicate data from **PostgreSQL to Oracle** tables.
+- Worked with microservice patterns including service discovery, gateway routing, centralized configuration, fault tolerance, distributed logging, monitoring, and tracing; integrated **Kafka** for asynchronous downstream notifications.
+- Worked with **JWT / OAuth2**, JUnit, Mockito, and SonarQube quality gates with **>90% code coverage**.
+- Contributed to Java modernization from **Java 8 to 17 and later 21**.
 
 ## Selected projects
 
@@ -39,7 +43,7 @@ A role-based Django attendance platform integrating browser-camera input with Op
 
 ### Multilingual LLM Adaptation Pipeline
 
-An ongoing research project combining LoRA experts, embedding models, and routing techniques across 200+ languages. Automated training, evaluation, and expert routing workflows achieved **93.27% Top-1 routing accuracy**.
+An ongoing research project combining LoRA experts, embedding models, and routing techniques across multilingual workloads. Automated training, evaluation, and expert routing workflows achieved **93.27% Top-1 routing accuracy**.
 
 `Python` `PyTorch` `Transformers` `LoRA` `LLMs`
 
