@@ -52,7 +52,7 @@ The academic team repository is private, so I describe the technical work and re
 - Built periodic PostgreSQL-to-Oracle replication using Spring Batch and worked with Kafka for asynchronous downstream notifications.
 - Worked with JUnit, Mockito, JWT/OAuth2 and SonarQube quality gates with **>90% code coverage**, and contributed to Java modernization from 8 to 17 and later 21.
 
-## Selected Projects
+## Projects
 
 ### How to Train Your Large Language Model 2 (HTYLLM2)
 Current academic project-group work on efficient multilingual LLM adaptation, LoRA cluster experts, routing, reproducible evaluation and low-resource language performance across 198 languages.
