@@ -1,91 +1,87 @@
-# Hi, I'm Dhruvinsinh Rathod 👋
+![Dhruvinsinh Rathod | Backend, Machine Learning and LLMs](assets/profile-banner.svg)
 
-### Software Engineer · Java Backend · Multilingual LLM Research
+<p>
+  <a href="https://dhruvinrathod.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-F4BD4F?style=flat-square&amp;logo=github&amp;logoColor=080F1F"></a>
+  <a href="https://www.linkedin.com/in/dhruvinsinh"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="mailto:dhruvinsinh.r.rathod@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-253047?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
 
-I’m a software engineer with **3+ years of professional experience** in Java backend development, Spring Boot, Spring Batch, REST services, microservices, SQL, testing and CI/CD. I am currently pursuing an **M.Sc. in Computer Science at Paderborn University, Germany**, where I am expanding into multilingual LLM engineering and model adaptation.
+### Hey, I'm Dhruvinsinh
 
-My profile combines a professional **software-engineering foundation** with current hands-on work in **LLMs, PyTorch, Transformers, LoRA, multilingual adaptation and evaluation**.
+I work on **multilingual language models, parameter-efficient fine-tuning and evaluation**, with a foundation in building production backend systems.
 
-I’m currently open to **Werkstudent opportunities in Software Engineering, Backend Development, and ML/LLM Engineering in Germany**.
+I'm pursuing my **M.Sc. in Computer Science at Paderborn University**, Germany. Previously, I spent **3+ years at Accenture** working with Java, Spring Boot, REST APIs and data migration pipelines. I enjoy the engineering around ML too: preparing data, making experiments repeatable and understanding why a system behaves the way it does.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-dhruvinrathod.github.io-63e6be?style=flat-square&logo=github&logoColor=111111)](https://dhruvinrathod.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvinsinh-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dhruvinsinh)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dhruvinsinh.r.rathod@gmail.com)
+- **Working on:** multilingual LLM adaptation, LoRA experts, routing and held-out evaluation through the HTYLLM2 university project group.
+- **Also built:** a Django and OpenCV attendance application, from recognition to review, reporting and deployment.
+- **Exploring:** model efficiency, low-resource languages and the security of machine-learning systems.
+- **Looking for:** working student roles in AI/ML, LLM engineering, backend development or data engineering in Germany.
 
-## Current focus — HTYLLM2
+### Research & projects
 
-### How to Train Your Large Language Model 2 · Paderborn University
+| Project | What I work on | Stack / links |
+| --- | --- | --- |
+| **HTYLLM2 · Multilingual LLMs** | University team research on adapting language models with LoRA experts, selecting experts through routing, and comparing base, shared, oracle and routed systems. My work includes reproducible evaluation and experiment pipelines. | Python · PyTorch · Transformers · PEFT/LoRA |
+| **Face Recognition Attendance Portal** | Role-based attendance workflows with review, correction, finalization and CSV export, plus an OpenCV/LBPH recognition prototype. | Django · OpenCV · SQLite · [Code](https://github.com/DhruvinRathod/face-recognition-attendance-portal) · [Demo](https://face-attendance-demo.onrender.com) |
+| **Machine Unlearning & Backdoor Attacks** | University work studying face-recognition models before and after unlearning, with attention to security and accuracy trade-offs. | ML security · Biometrics · Experimental evaluation |
 
-I am currently contributing to the **HTYLLM2 project group** at the Data Science Group, Paderborn University. The project studies the **curse of multilinguality** and efficient ways to extend open-source language models to many languages without retraining the full model.
+*HTYLLM2 is collaborative academic work. Research code and unpublished results are kept within the project team.*
 
-Current project work includes:
+### Tools I use
 
-- A **frozen Llama-3.2 1B** base model with parameter-efficient adaptation.
-- **198 languages** from the HPLT corpus in the current experimental setup.
-- **LoRA experts** trained for semantic language clusters.
-- **Embedding-based routing** to select an expert from the input text rather than requiring a language ID.
-- Reproducible held-out evaluation comparing **base, shared, oracle, and routed** systems.
-- In the current Approach C project result, the deployed routed system reduces held-out perplexity by **49.7%** against the frozen base, with a **+3.7%** gap versus oracle expert selection.
+**Machine learning & LLMs**
 
-The academic team repository is private, so I describe the technical work and results publicly without exposing group code.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT%20%2F%20LoRA-253047?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-## Core skills
+**Backend, data & delivery**
 
-- **Programming Languages:** Java 8/17/21, Python, SQL, JavaScript
-- **Backend Engineering:** Spring Boot, Spring Batch, REST APIs, Microservices, JPA/JDBC, Django
-- **LLM & Machine Learning:** PyTorch, Hugging Face Transformers, Llama 3.2, PEFT/LoRA, multilingual LLMs, embedding-based routing, LLM evaluation, NumPy, Pandas
-- **Microservices & Integration:** API Gateway, Eureka / Service Discovery, centralized configuration, fault tolerance, Kafka, asynchronous messaging
-- **Databases & Data Processing:** PostgreSQL, Oracle SQL, data migration, validation, batch processing, data replication
-- **Testing & Quality:** JUnit, Mockito, SonarQube, code coverage, quality gates
-- **DevOps & Observability:** Git, GitHub, Bitbucket, Jenkins, CI/CD, Linux, logging, monitoring, tracing
-- **Security:** JWT, OAuth 2.0, Spring Security
+![Java](https://img.shields.io/badge/Java-F4BD4F?style=flat-square&logo=openjdk&logoColor=black)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## Professional experience
+REST APIs · Spring Batch · JPA/JDBC · JUnit · Mockito · CI/CD
 
-### Software Engineer / Java Developer — Accenture
-`July 2021 – March 2025`
+<details>
+<summary><b>Professional background</b></summary>
 
-- Worked in a North American healthcare migration environment supporting movement of health-insurance data from a legacy platform to Epic EHR.
-- Developed multithreaded Spring Batch processing using Executor Framework and CompletableFuture for concurrent record comparison and migration workflows.
-- Automated validation-report generation after migration batch jobs, reducing approximately **9 hours of manual effort**.
-- Built backend services for a Quick View application using Spring Boot and REST behind an API Gateway.
-- Built periodic PostgreSQL-to-Oracle replication using Spring Batch and worked with Kafka for asynchronous downstream notifications.
-- Worked with JUnit, Mockito, JWT/OAuth2 and SonarQube quality gates with **>90% code coverage**, and contributed to Java modernization from 8 to 17 and later 21.
+**Accenture Solutions Private Limited · July 2021 – March 2025**
 
-## Projects
+- **Software Engineering Analyst:** June 2023 – March 2025
+- **Application Development Associate:** July 2021 – May 2023
 
-### How to Train Your Large Language Model 2 (HTYLLM2)
-Current academic project-group work on efficient multilingual LLM adaptation, LoRA cluster experts, routing, reproducible evaluation and low-resource language performance across 198 languages.
+Built and maintained Java/Spring Boot services in healthcare data migration workflows. Worked on REST APIs, batch processing, PostgreSQL and Oracle integration, testing and Java modernization. A multithreaded validation utility removed approximately **nine hours of manual work per migration cycle**.
 
-### Face Recognition Attendance Portal
-Role-based Django attendance application with course/session workflows, review, correction, finalization, CSV export and a local consent-based OpenCV/LBPH recognition prototype.
+That experience shapes how I approach ML projects: check the data, test the assumptions and make the workflow maintainable.
 
-[**Live Demo ↗**](https://face-attendance-demo.onrender.com) · [**Source Code ↗**](https://github.com/DhruvinRathod/face-recognition-attendance-portal)
+</details>
 
-## Certifications
+<details>
+<summary><b>Education, certifications & community</b></summary>
 
-- Microsoft Certified: Azure Data Fundamentals
-- Green Software for Practitioners (LFC131) — The Linux Foundation
-- Microsoft Certified: Azure Fundamentals
-
-## Recognition & leadership
-
+- **M.Sc. Computer Science**, Paderborn University · expected March 2028
+- **B.E. Computer Engineering**, Gujarat Technological University · CGPA 8.88/10
+- Microsoft Certified: Azure Fundamentals and Azure Data Fundamentals
+- Green Software for Practitioners (LFC131), The Linux Foundation
 - IEEE Computer Society **“20 in their 20s”** honouree
 - IEEE India Council Outstanding Student Volunteer Award
-- IEEE Richard E. Merwin Student Scholarship
-- Star of the Month recognitions during Accenture healthcare-client work
-- IEEE volunteer since 2019; student leader, mentor and guest speaker with experience helping lead and organize **100+ events**
+- Richard E. Merwin Student Scholarship
+- IEEE volunteer, mentor and student leader; helped lead and organize **100+ events**
 
-## Education
-
-- **M.Sc. Computer Science**, Paderborn University — expected March 2028
-- **B.E. Computer Engineering**, Gujarat Technological University — CGPA 8.88 / 10
-
-## Languages
-
-- English — C1
-- German — A2, currently learning
+</details>
 
 ---
 
-📍 Paderborn, Germany · Available for working-student roles · [View my portfolio](https://dhruvinrathod.github.io)
+**Paderborn, Germany** · Available up to **20 hours/week** during the semester  
+[Portfolio](https://dhruvinrathod.github.io) · [LinkedIn](https://www.linkedin.com/in/dhruvinsinh) · [Get in touch](mailto:dhruvinsinh.r.rathod@gmail.com)

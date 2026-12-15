@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Dhruvinsinh Rathod. Software engineering meets multilingual AI.">
+<rect width="1200" height="320" rx="14" fill="#080f1f"/>
+<g fill="none" stroke="#253047" stroke-width="1"><path d="M845 0v320M945 0v320M1045 0v320M1145 0v320M800 60h400M800 160h400M800 260h400"/></g>
+<g stroke="#f4bd4f" stroke-opacity=".5" stroke-width="2"><path d="M875 85l100 75-100 75M975 85l100 75-100 75M875 85h100M875 235h100"/></g>
+<g fill="#f4bd4f"><circle cx="875" cy="85" r="6"/><circle cx="975" cy="85" r="6"/><circle cx="975" cy="160" r="7"/><circle cx="1075" cy="160" r="7"/><circle cx="875" cy="235" r="6"/><circle cx="975" cy="235" r="6"/></g>
+<text x="54" y="65" font-family="monospace" font-size="16" letter-spacing="3" fill="#f4bd4f">// BACKEND · MACHINE LEARNING · LLMs</text>
+<text x="54" y="139" font-family="Arial,sans-serif" font-weight="700" font-size="48" fill="#eef1f7">Dhruvinsinh Rathod</text>
+<text x="54" y="190" font-family="Arial,sans-serif" font-size="25" fill="#a6afc0">Software engineering meets multilingual AI.</text>
+<text x="54" y="268" font-family="monospace" font-size="16" fill="#a6afc0">Python / PyTorch / LoRA / Java / Spring Boot</text>
+</svg>
